@@ -3,8 +3,6 @@ function Footer() {
     return (
         <div className="footer">
 
-            <button type="button" onClick={themeSwap} id="button">Swap theme</button>
-
             <a href="#" id="back">↑ Back to Top ↑</a>
 
             <div id="links">
